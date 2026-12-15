@@ -57,8 +57,8 @@ RpLight* RpLightSetConeAngle(RpLight* light, float coneAngle) {
     return light;
 }
 
-void RpLightRegisterPlugin(RwUInt32 size, RwUInt32 a1, void* a2, void* a3, void* a4) {
-    _rwPluginRegistryAddPlugin(&lightTKList, size, a1, a2, a3, a4);
+RwInt32 RpLightRegisterPlugin(RwInt32 size, RwUInt32 pluginID, RwPluginObjectConstructor constructCB, RwPluginObjectDestructor destructCB, RwPluginObjectCopy copyCB) {
+    return _rwPluginRegistryAddPlugin(&lightTKList, size, pluginID, constructCB, destructCB, copyCB);
 }
 
 RwBool RpLightDestroy(RpLight* light) {
@@ -69,7 +69,7 @@ RwBool RpLightDestroy(RpLight* light) {
     return TRUE;
 }
 
-RpLight* RpLightCreate(RpLightType type) {
+RpLight* RpLightCreate(RwUInt32 type) {
     RpLight* light = RwEngineInstance->memoryAlloc(*(RwFreeList**)((RwInt32)RwEngineInstance + lightModule.globalsOffset));
     if (light == NULL) {
         return NULL;

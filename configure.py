@@ -746,7 +746,7 @@ config.libs = [
             Object(NonMatching, "engine/wrap/DKW_Im2D.cpp"),
             Object(NonMatching, "engine/wrap/DKW_ImageTGA.cpp"),
             Object(NonMatching, "engine/wrap/DKW_InstanceEngine.cpp"),
-            Object(NonMatching, "engine/wrap/DKW_Light.cpp"),
+            Object(Matching, "engine/wrap/DKW_Light.cpp"),
             Object(NonMatching, "engine/wrap/DKW_Material.cpp"),
             Object(NonMatching, "engine/wrap/DKW_MatFX.cpp"),
             Object(Equivalent, "engine/wrap/DKW_Matrix.cpp"),

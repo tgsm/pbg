@@ -4,6 +4,7 @@
 #include <rwsdk/baimage.h>
 #include <rwsdk/batypehf.h>
 #include <rwsdk/plcore/bamemory.h>
+#include <rwsdk/plcore/batkreg.h>
 
 #ifdef __cplusplus
 extern "C" {
@@ -45,9 +46,11 @@ RpLight* RpLightSetRadius(RpLight* light, RwReal radius);
 RpLight* RpLightSetColor(RpLight* light, RwRGBAReal* color);
 RwReal RpLightGetConeAngle(RpLight* light);
 RpLight* RpLightSetConeAngle(RpLight* light, RwReal coneAngle);
-void RpLightRegisterPlugin(RwUInt32 size, RwUInt32 a1, void* a2, void* a3, void* a4);
+RwInt32 RpLightRegisterPlugin(RwInt32 size, RwUInt32 pluginID, RwPluginObjectConstructor constructCB, RwPluginObjectDestructor destructCB, RwPluginObjectCopy copyCB);
+RwInt32 RpLightRegisterPluginStream(RwUInt32 pluginID, RwPluginDataChunkReadCallBack readCB, RwPluginDataChunkWriteCallBack writeCB, RwPluginDataChunkGetSizeCallBack getSizeCB);
+RwInt32 RpLightSetStreamAlwaysCallBack(RwUInt32 pluginID, RwPluginDataChunkAlwaysCallBack alwaysCB);
 RwBool RpLightDestroy(RpLight* light);
-RpLight* RpLightCreate(RpLightType type);
+RpLight* RpLightCreate(RwUInt32 type);
 void* _rpLightClose(void* a0);
 void* _rpLightOpen(void* a0, RwUInt32 globalsOffset);
 
