@@ -2,19 +2,23 @@
 #define ENGINE_DISPLAY_CLIGHT_H
 
 #include "engine/display/ILight.h"
-
-class CDKW_Light;
+#include "engine/wrap/DKW_Light.h"
 
 namespace DKDSP {
 
-// TODO
 class CLight : public ILight {
 public:
     CDKW_Light* m_wrap_light;
-    U8 m_unkC[0x24 - 0xC];
+    CDKW_DirectionalLight* m_directional;
+    CDKW_PointLight* m_point;
+    CDKW_SpotLight* m_spot;
+    CDKW_SoftSpotLight* m_softspot;
+    BOOL m_enabled;
+    ELIGHTTYPE m_type;
 
 public:
     CLight(ELIGHTTYPE type);
+    ~CLight();
 
     virtual CDKW_Frame* GetFrame();
     virtual void SetFrame(CDKW_Frame* frame);
@@ -33,10 +37,11 @@ public:
     virtual void SetConeAngle(F32 angle);
     virtual F32 GetConeAngle();
 
+    void SetEnabled(BOOL enable);
+    void DrawCone(F32 angle, F32 radius_maybe, F32);
     void RenderLightDirectionnal();
     void RenderLightOmni();
     void RenderLightSpot();
-    void SetEnabled(BOOL enable);
 };
 REQUIRE_SIZE(CLight, 0x24);
 
