@@ -544,9 +544,9 @@ void CEntityMesh::EndLighting() {
         return;
     }
 
-    m_entity_manager->GetGame()->GetScene()->SetAmbient(m_unk60.m_r, m_unk60.m_g, m_unk60.m_b);
+    m_entity_manager->GetGame()->GetScene()->SetAmbient(m_unk60.red, m_unk60.green, m_unk60.blue);
     if (m_entity_light_01 != NULL) {
-        m_entity_light_01->GetLight()->SetColor(m_unk70.m_r, m_unk70.m_g, m_unk70.m_b);
+        m_entity_light_01->GetLight()->SetColor(m_unk70.red, m_unk70.green, m_unk70.blue);
     }
 
     m_entity_manager->GetGame()->GetDisplayEngine()->AlphaAtomicBufferization(TRUE);

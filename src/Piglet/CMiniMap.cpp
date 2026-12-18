@@ -416,7 +416,7 @@ void CMiniMap::RenderDarkenRooms(F32 dt) {
         // constructor is not inlined.
         CDKW_RGBAReal color = CDKW_RGBAReal(0.4f, 0.6f, 0.7f, 1.0f);
         color *= 0.5f;
-        m_scene->SetAmbient(color.m_r, color.m_g, color.m_b);
+        m_scene->SetAmbient(color.red, color.green, color.blue);
         if (m_clump20 != NULL) {
             m_scene->RenderClump(m_clump20);
         }

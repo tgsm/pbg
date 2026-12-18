@@ -132,9 +132,9 @@ CDKW_RGBAReal CShadowZone::RGBToHSV(CDKW_RGBAReal rgb) {
 
     CDKW_RGBAReal ret;
     f1 = -1.0f;
-    red = rgb.m_r;
-    green = rgb.m_g;
-    blue = rgb.m_b;
+    red = rgb.red;
+    green = rgb.green;
+    blue = rgb.blue;
     max_component = red;
     if (green > red) {
         max_component = green;
@@ -165,13 +165,13 @@ CDKW_RGBAReal CShadowZone::RGBToHSV(CDKW_RGBAReal rgb) {
             f1 -= 6.0f;
         }
 
-        ret.m_r = f1 * (1.0f/6.0f);
-        ret.m_g = yeah;
-        ret.m_b = max_component;
+        ret.red = f1 * (1.0f/6.0f);
+        ret.green = yeah;
+        ret.blue = max_component;
     } else {
-        ret.m_r = f1;
-        ret.m_g = 0.0f;
-        ret.m_b = max_component;
+        ret.red = f1;
+        ret.green = 0.0f;
+        ret.blue = max_component;
     }
 
     return ret;
@@ -186,9 +186,9 @@ CDKW_RGBAReal CShadowZone::HSVToRGB(CDKW_RGBAReal rgb) {
     F32 blue;
     F32 src_a;
 
-    red = rgb.m_r;
-    green = rgb.m_g;
-    blue = rgb.m_b;
+    red = rgb.red;
+    green = rgb.green;
+    blue = rgb.blue;
 
     src_a = 0.0f;
     if (red < 0.0f) {
@@ -207,34 +207,34 @@ CDKW_RGBAReal CShadowZone::HSVToRGB(CDKW_RGBAReal rgb) {
 
     switch (uVar1) {
         case 0:
-            ret.m_r = blue;
-            ret.m_g = fVar4;
-            ret.m_b = fVar2;
+            ret.red = blue;
+            ret.green = fVar4;
+            ret.blue = fVar2;
             break;
         case 1:
-            ret.m_r = fVar3;
-            ret.m_g = blue;
-            ret.m_b = fVar2;
+            ret.red = fVar3;
+            ret.green = blue;
+            ret.blue = fVar2;
             break;
         case 2:
-            ret.m_r = fVar2;
-            ret.m_g = blue;
-            ret.m_b = fVar4;
+            ret.red = fVar2;
+            ret.green = blue;
+            ret.blue = fVar4;
             break;
         case 3:
-            ret.m_r = fVar2;
-            ret.m_g = fVar3;
-            ret.m_b = blue;
+            ret.red = fVar2;
+            ret.green = fVar3;
+            ret.blue = blue;
             break;
         case 4:
-            ret.m_r = fVar4;
-            ret.m_g = fVar2;
-            ret.m_b = blue;
+            ret.red = fVar4;
+            ret.green = fVar2;
+            ret.blue = blue;
             break;
         case 5:
-            ret.m_r = blue;
-            ret.m_g = fVar2;
-            ret.m_b = fVar3;
+            ret.red = blue;
+            ret.green = fVar2;
+            ret.blue = fVar3;
             break;
     }
 

@@ -412,7 +412,7 @@ void CScene::RenderShadowMap(IShadowMap* shadow_map) {
         m_unk98 = FALSE;
 
         ReenableLightsIGuess();
-        SetAmbient(m_colorC0.m_r, m_colorC0.m_g, m_colorC0.m_b);
+        SetAmbient(m_colorC0.red, m_colorC0.green, m_colorC0.blue);
     }
 }
 
@@ -453,7 +453,7 @@ void CScene::UpdateShadowMaps() {
         m_unk98 = FALSE;
 
         ReenableLightsIGuess();
-        SetAmbient(m_colorC0.m_r, m_colorC0.m_g, m_colorC0.m_b);
+        SetAmbient(m_colorC0.red, m_colorC0.green, m_colorC0.blue);
     }
 }
 
@@ -1009,27 +1009,26 @@ BOOL CScene::PickComputePixelRay(ICamera* camera_, F32 a2, F32 a3, CDKW_V3d& a4,
 
 void CScene::SetAmbient(F32 red, F32 green, F32 blue) {
     if (m_world != NULL) {
-        // FIXME: Make CDKW_RGBAReal inherit RwRGBAReal
         CDKW_RGBAReal color(red, green, blue, 1.0f);
-        RpLightSetColor(m_world->m_rw_light, (RwRGBAReal*)&color);
+        RpLightSetColor(m_world->m_rw_light, &color);
     }
 
-    m_ambient_color.m_r = red;
-    m_ambient_color.m_g = green;
-    m_ambient_color.m_b = blue;
-    m_ambient_color.m_a = 1.0f;
+    m_ambient_color.red = red;
+    m_ambient_color.green = green;
+    m_ambient_color.blue = blue;
+    m_ambient_color.alpha = 1.0f;
 }
 
 F32 CScene::GetAmbientRed() {
-    return m_ambient_color.m_r;
+    return m_ambient_color.red;
 }
 
 F32 CScene::GetAmbientGreen() {
-    return m_ambient_color.m_g;
+    return m_ambient_color.green;
 }
 
 F32 CScene::GetAmbientBlue() {
-    return m_ambient_color.m_b;
+    return m_ambient_color.blue;
 }
 
 void CScene::SelectCamera(int id) {

@@ -244,10 +244,10 @@ void CParticleEmitterDefinition::SetupDefault() {
     m_unk10.m_initial_direction_bias.y = 0.0f;
     m_unk10.m_initial_direction_bias.z = 0.0f;
 
-    m_unk10.m_unk3C.m_r = 255.0f;
-    m_unk10.m_unk3C.m_g = 255.0f;
-    m_unk10.m_unk3C.m_b = 255.0f;
-    m_unk10.m_unk3C.m_a = 255.0f;
+    m_unk10.m_unk3C.red = 255.0f;
+    m_unk10.m_unk3C.green = 255.0f;
+    m_unk10.m_unk3C.blue = 255.0f;
+    m_unk10.m_unk3C.alpha = 255.0f;
 
     m_unk10.m_emitter_size.x = 0.0f;
     m_unk10.m_emitter_size.y = 0.0f;
@@ -265,22 +265,22 @@ void CParticleEmitterDefinition::SetupDefault() {
     m_unk10.m_initial_velocity = 1.0f;
     m_unk10.m_initial_velocity_bias = 0.0f;
 
-    m_unk10.m_start_tex_coords.m_r = 0.0f;
-    m_unk10.m_start_tex_coords.m_g = 0.0f;
-    m_unk10.m_start_tex_coords.m_b = 1.0f;
-    m_unk10.m_start_tex_coords.m_a = 1.0f;
-    m_unk10.m_unkAC.m_r = 0.0f;
-    m_unk10.m_unkAC.m_g = 0.0f;
-    m_unk10.m_unkAC.m_b = 0.0f;
-    m_unk10.m_unkAC.m_a = 0.0f;
-    m_unk10.m_end_tex_coords.m_r = 0.0f;
-    m_unk10.m_end_tex_coords.m_g = 0.0f;
-    m_unk10.m_end_tex_coords.m_b = 1.0f;
-    m_unk10.m_end_tex_coords.m_a = 1.0f;
-    m_unk10.m_unkCC.m_r = 0.0f;
-    m_unk10.m_unkCC.m_g = 0.0f;
-    m_unk10.m_unkCC.m_b = 0.0f;
-    m_unk10.m_unkCC.m_a = 0.0f;
+    m_unk10.m_start_tex_coords.red = 0.0f;
+    m_unk10.m_start_tex_coords.green = 0.0f;
+    m_unk10.m_start_tex_coords.blue = 1.0f;
+    m_unk10.m_start_tex_coords.alpha = 1.0f;
+    m_unk10.m_unkAC.red = 0.0f;
+    m_unk10.m_unkAC.green = 0.0f;
+    m_unk10.m_unkAC.blue = 0.0f;
+    m_unk10.m_unkAC.alpha = 0.0f;
+    m_unk10.m_end_tex_coords.red = 0.0f;
+    m_unk10.m_end_tex_coords.green = 0.0f;
+    m_unk10.m_end_tex_coords.blue = 1.0f;
+    m_unk10.m_end_tex_coords.alpha = 1.0f;
+    m_unk10.m_unkCC.red = 0.0f;
+    m_unk10.m_unkCC.green = 0.0f;
+    m_unk10.m_unkCC.blue = 0.0f;
+    m_unk10.m_unkCC.alpha = 0.0f;
 
     m_unk10.m_start_size.x = 1.0f;
     m_unk10.m_start_size.y = 1.0f;
@@ -291,22 +291,22 @@ void CParticleEmitterDefinition::SetupDefault() {
     m_unk10.m_end_size_bias.x = 0.0f;
     m_unk10.m_end_size_bias.y = 0.0f;
 
-    m_unk10.m_start_color.m_r = 255.0f;
-    m_unk10.m_start_color.m_g = 255.0f;
-    m_unk10.m_start_color.m_b = 255.0f;
-    m_unk10.m_start_color.m_a = 255.0f;
-    m_unk10.m_start_color_bias.m_r = 0.0f;
-    m_unk10.m_start_color_bias.m_g = 0.0f;
-    m_unk10.m_start_color_bias.m_b = 0.0f;
-    m_unk10.m_start_color_bias.m_a = 0.0f;
-    m_unk10.m_end_color.m_r = 255.0f;
-    m_unk10.m_end_color.m_g = 255.0f;
-    m_unk10.m_end_color.m_b = 255.0f;
-    m_unk10.m_end_color.m_a = 255.0f;
-    m_unk10.m_end_color_bias.m_r = 0.0f;
-    m_unk10.m_end_color_bias.m_g = 0.0f;
-    m_unk10.m_end_color_bias.m_b = 0.0f;
-    m_unk10.m_end_color_bias.m_a = 0.0f;
+    m_unk10.m_start_color.red = 255.0f;
+    m_unk10.m_start_color.green = 255.0f;
+    m_unk10.m_start_color.blue = 255.0f;
+    m_unk10.m_start_color.alpha = 255.0f;
+    m_unk10.m_start_color_bias.red = 0.0f;
+    m_unk10.m_start_color_bias.green = 0.0f;
+    m_unk10.m_start_color_bias.blue = 0.0f;
+    m_unk10.m_start_color_bias.alpha = 0.0f;
+    m_unk10.m_end_color.red = 255.0f;
+    m_unk10.m_end_color.green = 255.0f;
+    m_unk10.m_end_color.blue = 255.0f;
+    m_unk10.m_end_color.alpha = 255.0f;
+    m_unk10.m_end_color_bias.red = 0.0f;
+    m_unk10.m_end_color_bias.green = 0.0f;
+    m_unk10.m_end_color_bias.blue = 0.0f;
+    m_unk10.m_end_color_bias.alpha = 0.0f;
 }
 
 }

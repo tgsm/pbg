@@ -475,9 +475,9 @@ void CGameRoomManager::RenderFadeWarpForFight(DKDSP::IEngine* display_engine) {
         new_ambient = 1.0f - new_ambient;
     }
 
-    ambient.m_r = m_game->GetScene()->GetAmbientRed();
-    ambient.m_g = m_game->GetScene()->GetAmbientGreen();
-    ambient.m_b = m_game->GetScene()->GetAmbientBlue();
+    ambient.red = m_game->GetScene()->GetAmbientRed();
+    ambient.green = m_game->GetScene()->GetAmbientGreen();
+    ambient.blue = m_game->GetScene()->GetAmbientBlue();
     scene->SetAmbient(new_ambient, new_ambient, new_ambient);
 
     nb_warps = m_game->GetEntityManager()->GetEntityTypeCount(ENTITY_WARP);
@@ -511,7 +511,7 @@ void CGameRoomManager::RenderFadeWarpForFight(DKDSP::IEngine* display_engine) {
         scene->GetLight(i)->Affect(affects[i]);
     }
 
-    scene->SetAmbient(ambient.m_r, ambient.m_g, ambient.m_b);
+    scene->SetAmbient(ambient.red, ambient.green, ambient.blue);
 
     if (m_unk4C != NULL) {
         phial = m_unk4C->m_phial;

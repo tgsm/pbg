@@ -110,13 +110,13 @@ public:
                 char* name_ = dest.GetName();
 
                 if (dkdsp_stricmp(name_, "R") == 0) {
-                    dest_color->m_r = dest.GetFloatValue();
+                    dest_color->red = dest.GetFloatValue();
                 } else if (dkdsp_stricmp(name_, "G") == 0) {
-                    dest_color->m_g = dest.GetFloatValue();
+                    dest_color->green = dest.GetFloatValue();
                 } else if (dkdsp_stricmp(name_, "B") == 0) {
-                    dest_color->m_b = dest.GetFloatValue();
+                    dest_color->blue = dest.GetFloatValue();
                 } else if (dkdsp_stricmp(name_, "A") == 0) {
-                    dest_color->m_a = dest.GetFloatValue();
+                    dest_color->alpha = dest.GetFloatValue();
                 }
             } while (dest.GetNextSiblingChunk(dest));
         }
@@ -137,13 +137,13 @@ public:
                 char* name_ = dest.GetName();
 
                 if (dkdsp_stricmp(name_, "U1") == 0) {
-                    dest_coords->m_r = dest.GetFloatValue();
+                    dest_coords->red = dest.GetFloatValue();
                 } else if (dkdsp_stricmp(name_, "V1") == 0) {
-                    dest_coords->m_g = dest.GetFloatValue();
+                    dest_coords->green = dest.GetFloatValue();
                 } else if (dkdsp_stricmp(name_, "U2") == 0) {
-                    dest_coords->m_b = dest.GetFloatValue();
+                    dest_coords->blue = dest.GetFloatValue();
                 } else if (dkdsp_stricmp(name_, "V2") == 0) {
-                    dest_coords->m_a = dest.GetFloatValue();
+                    dest_coords->alpha = dest.GetFloatValue();
                 }
             } while (dest.GetNextSiblingChunk(dest));
         }

@@ -152,9 +152,9 @@ void CEntityLight::Parse(DkXmd::CChunkIterator iter) {
                     params.light = m_entity_manager->GetGame()->GetScene()->CopyLight(m_light4C);
                     m_entity_manager->GetGame()->GetScene()->EnableLight(params.light, 0);
                     params.shadow_map = m_entity_manager->GetGame()->GetScene()->CreateShadowMap(params.light, shadowmap_width, shadowmap_height, 16);
-                    params.color.m_r = red;
-                    params.color.m_g = green;
-                    params.color.m_b = blue;
+                    params.color.red = red;
+                    params.color.green = green;
+                    params.color.blue = blue;
                     params.shadow_map->SetShadowColor(red, green, blue);
                     params.shadow_map->GetCamera()->SetViewWindow(view_width, view_height);
                     params.shadow_map->SetBlurLevel(2);
