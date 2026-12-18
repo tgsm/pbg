@@ -651,7 +651,7 @@ config.libs = [
             Object(NonMatching, "engine/display/CScene.cpp", extra_cflags=["-bool off"]),
             Object(Matching, "engine/display/ICamera.cpp"),
             Object(Matching, "engine/display/CCamera.cpp"),
-            Object(NonMatching, "engine/display/ILight.cpp"),
+            Object(Matching, "engine/display/ILight.cpp"),
             Object(NonMatching, "engine/display/CLight.cpp"),
             Object(NonMatching, "engine/display/IRWStream.cpp"),
             Object(NonMatching, "engine/display/CRWStream.cpp"),

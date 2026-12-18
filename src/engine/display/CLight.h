@@ -19,14 +19,14 @@ public:
     virtual CDKW_Frame* GetFrame();
     virtual void SetFrame(CDKW_Frame* frame);
     virtual ELIGHTTYPE GetLightType();
-    virtual void func14();
+    virtual void Release();
     virtual BOOL IsEnabled();
     virtual void GetSettingsFromLight(ILight* light);
     virtual void SetColor(F32 red, F32 green, F32 blue);
     virtual F32 GetColorRed();
     virtual F32 GetColorGreen();
     virtual F32 GetColorBlue();
-    virtual void Affect(U32);
+    virtual void Affect(U32 affected);
     virtual U32 GetAffected();
     virtual void SetRadius(F32 radius);
     virtual F32 GetRadius();
