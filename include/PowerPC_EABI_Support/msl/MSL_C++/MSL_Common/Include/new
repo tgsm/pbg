@@ -3,7 +3,7 @@
 
 #include "size_t.h"
 
-static inline void* operator new(size_t count, void* ptr) {
+inline void* operator new(size_t count, void* ptr) {
     return ptr;
 }
 
